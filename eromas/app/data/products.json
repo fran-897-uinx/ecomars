@@ -1,0 +1,1106 @@
+[
+  {
+    "id": 1,
+    "ProductName": "Samsung S21 utrla",
+    "category": "technology",
+    "image": "/test.jpg",
+    "avaiableLength": 12,
+    "verified": true,
+    "oldprice": 129000,
+    "newprice": 125000,
+    "brand": "IOS",
+    "details": [
+      "Lorem ipsum dolor, sit amet consectetur adipisicing elit. Possimus facere minus, molestiae dolore fugiat aut necessitatibus quibusdam reiciendis, vitae deleniti eveniet voluptatibus. Expedita exercitationem neque voluptatem consequatur reprehenderit nobis pariatur.",
+      "Lorem ipsum dolor, sit amet consectetur adipisicing elit. Possimus facere minus, molestiae dolore fugiat aut necessitatibus quibusdam reiciendis, vitae deleniti eveniet voluptatibus. Expedita exercitationem neque voluptatem consequatur reprehenderit nobis pariatur.",
+      "Lorem ipsum dolor, sit amet consectetur adipisicing elit. Possimus facere minus, molestiae dolore fugiat aut necessitatibus quibusdam reiciendis, vitae deleniti eveniet voluptatibus. Expedita exercitationem neque voluptatem consequatur reprehenderit nobis pariatur."
+    ],
+    "Specification": [
+      {
+        "title": "Key Features",
+        "lists": [
+          "6.7 iniches IPS LCD display",
+          "Mediatek Helio G85 (12mm)",
+          "4GB RAM/128 internal storage",
+          "50 MP, f/18, (wide), AF,2 MP, f/24",
+          "8 MP front-facing Camera battery",
+          "5,000 mAh non-removeable battery",
+          "15W fast charging support"
+        ]
+      },
+      {
+        "title": "What's in the box ",
+        "lists": [
+          "6.7 iniches IPS LCD display",
+          "Mediatek Helio G85 (12mm)",
+          "4GB RAM/128 internal storage",
+          "50 MP, f/18, (wide), AF,2 MP, f/24",
+          "8 MP front-facing Camera battery",
+          "5,000 mAh non-removeable battery",
+          "15W fast charging support"
+        ]
+      },
+      {
+        "title": "Specification",
+        "lists": [
+          "6.7 iniches IPS LCD display",
+          "Mediatek Helio G85 (12mm)",
+          "4GB RAM/128 internal storage",
+          "50 MP, f/18, (wide), AF,2 MP, f/24",
+          "8 MP front-facing Camera battery",
+          "5,000 mAh non-removeable battery",
+          "15W fast charging support"
+        ]
+      }
+    ],
+    "discription": [
+      {
+        "Images": ["/test.jpg", "/test2.jpg", "/test.jpg", "/test2.jpg"],
+        "Discription": "500 watt Strenght fast in capture",
+        "sub_discription": "500 watt Strenght fast in capture"
+      },
+      {
+        "Images": ["/test.jpg", "/test2.jpg", "/test.jpg", "/test2.jpg"],
+        "Discription": "500 watt Strenght fast in capture",
+        "sub_discription": "500 watt Strenght fast in capture"
+      },
+      {
+        "title": "Front and Rear Camera View",
+        "Images": ["/test.jpg"],
+        "Discription": "500 watt Strenght fast in capture",
+        "sub_discription": "500 watt Strenght fast in capture"
+      },
+      {
+        "title": "Front and Rear Camera View",
+        "Images": ["/test.jpg", "/test2.jpg"]
+      },
+      {
+        "title": "Front and Rear Camera View",
+        "Images": ["/test.jpg", "/test.jpg", "/test2.jpg"]
+      },
+      {
+        "title": "Front and Rear Camera View",
+        "Images": [
+          "/test.jpg",
+          "/test2.jpg",
+          "/test.jpg",
+          "/test2.jpg",
+          "/test2.jpg"
+        ],
+        "Discription": "500 watt Strenght fast in capture",
+        "sub_discription": "500 watt Strenght fast in capture"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "ProductName": "Iphone 12 pro",
+    "category": "technology",
+    "image": "/test.jpg",
+    "avaiableLength": 12,
+    "verified": true,
+    "oldprice": 129000,
+    "newprice": 125000,
+    "brand": "IOS",
+    "details": [
+      "Lorem ipsum dolor, sit amet consectetur adipisicing elit. Possimus facere minus, molestiae dolore fugiat aut necessitatibus quibusdam reiciendis, vitae deleniti eveniet voluptatibus. Expedita exercitationem neque voluptatem consequatur reprehenderit nobis pariatur.",
+      "Lorem ipsum dolor, sit amet consectetur adipisicing elit. Possimus facere minus, molestiae dolore fugiat aut necessitatibus quibusdam reiciendis, vitae deleniti eveniet voluptatibus. Expedita exercitationem neque voluptatem consequatur reprehenderit nobis pariatur.",
+      "Lorem ipsum dolor, sit amet consectetur adipisicing elit. Possimus facere minus, molestiae dolore fugiat aut necessitatibus quibusdam reiciendis, vitae deleniti eveniet voluptatibus. Expedita exercitationem neque voluptatem consequatur reprehenderit nobis pariatur."
+    ],
+    "Specification": [
+      {
+        "title": "Key Features",
+        "lists": [
+          "6.7 iniches IPS LCD display",
+          "Mediatek Helio G85 (12mm)",
+          "4GB RAM/128 internal storage",
+          "50 MP, f/18, (wide), AF,2 MP, f/24",
+          "8 MP front-facing Camera battery",
+          "5,000 mAh non-removeable battery",
+          "15W fast charging support"
+        ]
+      },
+      {
+        "title": "What's in the box ",
+        "lists": [
+          "6.7 iniches IPS LCD display",
+          "Mediatek Helio G85 (12mm)",
+          "4GB RAM/128 internal storage",
+          "50 MP, f/18, (wide), AF,2 MP, f/24",
+          "8 MP front-facing Camera battery",
+          "5,000 mAh non-removeable battery",
+          "15W fast charging support"
+        ]
+      },
+      {
+        "title": "Specification",
+        "lists": [
+          "6.7 iniches IPS LCD display",
+          "Mediatek Helio G85 (12mm)",
+          "4GB RAM/128 internal storage",
+          "50 MP, f/18, (wide), AF,2 MP, f/24",
+          "8 MP front-facing Camera battery",
+          "5,000 mAh non-removeable battery",
+          "15W fast charging support"
+        ]
+      }
+    ],
+    "discription": [
+      {
+        "Images": ["/test.jpg", "/test2.jpg", "/test.jpg", "/test2.jpg"],
+        "Discription": "500 watt Strenght fast in capture",
+        "sub_discription": "500 watt Strenght fast in capture"
+      },
+      {
+        "Images": ["/test.jpg", "/test2.jpg", "/test.jpg", "/test2.jpg"],
+        "Discription": "500 watt Strenght fast in capture",
+        "sub_discription": "500 watt Strenght fast in capture"
+      },
+      {
+        "title": "Front and Rear Camera View",
+        "Images": ["/test.jpg"],
+        "Discription": "500 watt Strenght fast in capture",
+        "sub_discription": "500 watt Strenght fast in capture"
+      },
+      {
+        "title": "Front and Rear Camera View",
+        "Images": ["/test.jpg", "/test2.jpg"]
+      },
+      {
+        "title": "Front and Rear Camera View",
+        "Images": ["/test.jpg", "/test.jpg", "/test2.jpg"]
+      },
+      {
+        "title": "Front and Rear Camera View",
+        "Images": [
+          "/test.jpg",
+          "/test2.jpg",
+          "/test.jpg",
+          "/test2.jpg",
+          "/test2.jpg"
+        ],
+        "Discription": "500 watt Strenght fast in capture",
+        "sub_discription": "500 watt Strenght fast in capture"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "ProductName": "Iphone 12 pro",
+    "category": "technology",
+    "image": "/test.jpg",
+    "avaiableLength": 12,
+    "verified": true,
+    "oldprice": 129000,
+    "newprice": 125000,
+    "brand": "IOS",
+    "details": [
+      "Lorem ipsum dolor, sit amet consectetur adipisicing elit. Possimus facere minus, molestiae dolore fugiat aut necessitatibus quibusdam reiciendis, vitae deleniti eveniet voluptatibus. Expedita exercitationem neque voluptatem consequatur reprehenderit nobis pariatur.",
+      "Lorem ipsum dolor, sit amet consectetur adipisicing elit. Possimus facere minus, molestiae dolore fugiat aut necessitatibus quibusdam reiciendis, vitae deleniti eveniet voluptatibus. Expedita exercitationem neque voluptatem consequatur reprehenderit nobis pariatur.",
+      "Lorem ipsum dolor, sit amet consectetur adipisicing elit. Possimus facere minus, molestiae dolore fugiat aut necessitatibus quibusdam reiciendis, vitae deleniti eveniet voluptatibus. Expedita exercitationem neque voluptatem consequatur reprehenderit nobis pariatur."
+    ],
+    "Specification": [
+      {
+        "title": "Key Features",
+        "lists": [
+          "6.7 iniches IPS LCD display",
+          "Mediatek Helio G85 (12mm)",
+          "4GB RAM/128 internal storage",
+          "50 MP, f/18, (wide), AF,2 MP, f/24",
+          "8 MP front-facing Camera battery",
+          "5,000 mAh non-removeable battery",
+          "15W fast charging support"
+        ]
+      },
+      {
+        "title": "What's in the box ",
+        "lists": [
+          "6.7 iniches IPS LCD display",
+          "Mediatek Helio G85 (12mm)",
+          "4GB RAM/128 internal storage",
+          "50 MP, f/18, (wide), AF,2 MP, f/24",
+          "8 MP front-facing Camera battery",
+          "5,000 mAh non-removeable battery",
+          "15W fast charging support"
+        ]
+      },
+      {
+        "title": "Specification",
+        "lists": [
+          "6.7 iniches IPS LCD display",
+          "Mediatek Helio G85 (12mm)",
+          "4GB RAM/128 internal storage",
+          "50 MP, f/18, (wide), AF,2 MP, f/24",
+          "8 MP front-facing Camera battery",
+          "5,000 mAh non-removeable battery",
+          "15W fast charging support"
+        ]
+      }
+    ],
+    "discription": [
+      {
+        "Images": ["/test.jpg", "/test2.jpg", "/test.jpg", "/test2.jpg"],
+        "Discription": "500 watt Strenght fast in capture",
+        "sub_discription": "500 watt Strenght fast in capture"
+      },
+      {
+        "Images": ["/test.jpg", "/test2.jpg", "/test.jpg", "/test2.jpg"],
+        "Discription": "500 watt Strenght fast in capture",
+        "sub_discription": "500 watt Strenght fast in capture"
+      },
+      {
+        "title": "Front and Rear Camera View",
+        "Images": ["/test.jpg"],
+        "Discription": "500 watt Strenght fast in capture",
+        "sub_discription": "500 watt Strenght fast in capture"
+      },
+      {
+        "title": "Front and Rear Camera View",
+        "Images": ["/test.jpg", "/test2.jpg"]
+      },
+      {
+        "title": "Front and Rear Camera View",
+        "Images": ["/test.jpg", "/test.jpg", "/test2.jpg"]
+      },
+      {
+        "title": "Front and Rear Camera View",
+        "Images": [
+          "/test.jpg",
+          "/test2.jpg",
+          "/test.jpg",
+          "/test2.jpg",
+          "/test2.jpg"
+        ],
+        "Discription": "500 watt Strenght fast in capture",
+        "sub_discription": "500 watt Strenght fast in capture"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "ProductName": "Iphone 12 pro",
+    "category": "technology",
+    "image": "/test.jpg",
+    "avaiableLength": 12,
+    "verified": true,
+    "oldprice": 129000,
+    "newprice": 125000,
+    "brand": "IOS",
+    "details": [
+      "Lorem ipsum dolor, sit amet consectetur adipisicing elit. Possimus facere minus, molestiae dolore fugiat aut necessitatibus quibusdam reiciendis, vitae deleniti eveniet voluptatibus. Expedita exercitationem neque voluptatem consequatur reprehenderit nobis pariatur.",
+      "Lorem ipsum dolor, sit amet consectetur adipisicing elit. Possimus facere minus, molestiae dolore fugiat aut necessitatibus quibusdam reiciendis, vitae deleniti eveniet voluptatibus. Expedita exercitationem neque voluptatem consequatur reprehenderit nobis pariatur.",
+      "Lorem ipsum dolor, sit amet consectetur adipisicing elit. Possimus facere minus, molestiae dolore fugiat aut necessitatibus quibusdam reiciendis, vitae deleniti eveniet voluptatibus. Expedita exercitationem neque voluptatem consequatur reprehenderit nobis pariatur."
+    ],
+    "Specification": [
+      {
+        "title": "Key Features",
+        "lists": [
+          "6.7 iniches IPS LCD display",
+          "Mediatek Helio G85 (12mm)",
+          "4GB RAM/128 internal storage",
+          "50 MP, f/18, (wide), AF,2 MP, f/24",
+          "8 MP front-facing Camera battery",
+          "5,000 mAh non-removeable battery",
+          "15W fast charging support"
+        ]
+      },
+      {
+        "title": "What's in the box ",
+        "lists": [
+          "6.7 iniches IPS LCD display",
+          "Mediatek Helio G85 (12mm)",
+          "4GB RAM/128 internal storage",
+          "50 MP, f/18, (wide), AF,2 MP, f/24",
+          "8 MP front-facing Camera battery",
+          "5,000 mAh non-removeable battery",
+          "15W fast charging support"
+        ]
+      },
+      {
+        "title": "Specification",
+        "lists": [
+          "6.7 iniches IPS LCD display",
+          "Mediatek Helio G85 (12mm)",
+          "4GB RAM/128 internal storage",
+          "50 MP, f/18, (wide), AF,2 MP, f/24",
+          "8 MP front-facing Camera battery",
+          "5,000 mAh non-removeable battery",
+          "15W fast charging support"
+        ]
+      }
+    ],
+    "discription": [
+      {
+        "Images": ["/test.jpg", "/test2.jpg", "/test.jpg", "/test2.jpg"],
+        "Discription": "500 watt Strenght fast in capture",
+        "sub_discription": "500 watt Strenght fast in capture"
+      },
+      {
+        "Images": ["/test.jpg", "/test2.jpg", "/test.jpg", "/test2.jpg"],
+        "Discription": "500 watt Strenght fast in capture",
+        "sub_discription": "500 watt Strenght fast in capture"
+      },
+      {
+        "title": "Front and Rear Camera View",
+        "Images": ["/test.jpg"],
+        "Discription": "500 watt Strenght fast in capture",
+        "sub_discription": "500 watt Strenght fast in capture"
+      },
+      {
+        "title": "Front and Rear Camera View",
+        "Images": ["/test.jpg", "/test2.jpg"]
+      },
+      {
+        "title": "Front and Rear Camera View",
+        "Images": ["/test.jpg", "/test.jpg", "/test2.jpg"]
+      },
+      {
+        "title": "Front and Rear Camera View",
+        "Images": [
+          "/test.jpg",
+          "/test2.jpg",
+          "/test.jpg",
+          "/test2.jpg",
+          "/test2.jpg"
+        ],
+        "Discription": "500 watt Strenght fast in capture",
+        "sub_discription": "500 watt Strenght fast in capture"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "ProductName": "Iphone 12 pro",
+    "category": "technology",
+    "image": "/test.jpg",
+    "avaiableLength": 12,
+    "verified": true,
+    "oldprice": 129000,
+    "newprice": 125000,
+    "brand": "IOS",
+    "details": [
+      "Lorem ipsum dolor, sit amet consectetur adipisicing elit. Possimus facere minus, molestiae dolore fugiat aut necessitatibus quibusdam reiciendis, vitae deleniti eveniet voluptatibus. Expedita exercitationem neque voluptatem consequatur reprehenderit nobis pariatur.",
+      "Lorem ipsum dolor, sit amet consectetur adipisicing elit. Possimus facere minus, molestiae dolore fugiat aut necessitatibus quibusdam reiciendis, vitae deleniti eveniet voluptatibus. Expedita exercitationem neque voluptatem consequatur reprehenderit nobis pariatur.",
+      "Lorem ipsum dolor, sit amet consectetur adipisicing elit. Possimus facere minus, molestiae dolore fugiat aut necessitatibus quibusdam reiciendis, vitae deleniti eveniet voluptatibus. Expedita exercitationem neque voluptatem consequatur reprehenderit nobis pariatur."
+    ],
+    "Specification": [
+      {
+        "title": "Key Features",
+        "lists": [
+          "6.7 iniches IPS LCD display",
+          "Mediatek Helio G85 (12mm)",
+          "4GB RAM/128 internal storage",
+          "50 MP, f/18, (wide), AF,2 MP, f/24",
+          "8 MP front-facing Camera battery",
+          "5,000 mAh non-removeable battery",
+          "15W fast charging support"
+        ]
+      },
+      {
+        "title": "What's in the box ",
+        "lists": [
+          "6.7 iniches IPS LCD display",
+          "Mediatek Helio G85 (12mm)",
+          "4GB RAM/128 internal storage",
+          "50 MP, f/18, (wide), AF,2 MP, f/24",
+          "8 MP front-facing Camera battery",
+          "5,000 mAh non-removeable battery",
+          "15W fast charging support"
+        ]
+      },
+      {
+        "title": "Specification",
+        "lists": [
+          "6.7 iniches IPS LCD display",
+          "Mediatek Helio G85 (12mm)",
+          "4GB RAM/128 internal storage",
+          "50 MP, f/18, (wide), AF,2 MP, f/24",
+          "8 MP front-facing Camera battery",
+          "5,000 mAh non-removeable battery",
+          "15W fast charging support"
+        ]
+      }
+    ],
+    "discription": [
+      {
+        "Images": ["/test.jpg", "/test2.jpg", "/test.jpg", "/test2.jpg"],
+        "Discription": "500 watt Strenght fast in capture",
+        "sub_discription": "500 watt Strenght fast in capture"
+      },
+      {
+        "Images": ["/test.jpg", "/test2.jpg", "/test.jpg", "/test2.jpg"],
+        "Discription": "500 watt Strenght fast in capture",
+        "sub_discription": "500 watt Strenght fast in capture"
+      },
+      {
+        "title": "Front and Rear Camera View",
+        "Images": ["/test.jpg"],
+        "Discription": "500 watt Strenght fast in capture",
+        "sub_discription": "500 watt Strenght fast in capture"
+      },
+      {
+        "title": "Front and Rear Camera View",
+        "Images": ["/test.jpg", "/test2.jpg"]
+      },
+      {
+        "title": "Front and Rear Camera View",
+        "Images": ["/test.jpg", "/test.jpg", "/test2.jpg"]
+      },
+      {
+        "title": "Front and Rear Camera View",
+        "Images": [
+          "/test.jpg",
+          "/test2.jpg",
+          "/test.jpg",
+          "/test2.jpg",
+          "/test2.jpg"
+        ],
+        "Discription": "500 watt Strenght fast in capture",
+        "sub_discription": "500 watt Strenght fast in capture"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "ProductName": "Iphone 12 pro",
+    "category": "technology",
+    "image": "/test.jpg",
+    "avaiableLength": 12,
+    "verified": true,
+    "oldprice": 129000,
+    "newprice": 125000,
+    "brand": "IOS",
+    "details": [
+      "Lorem ipsum dolor, sit amet consectetur adipisicing elit. Possimus facere minus, molestiae dolore fugiat aut necessitatibus quibusdam reiciendis, vitae deleniti eveniet voluptatibus. Expedita exercitationem neque voluptatem consequatur reprehenderit nobis pariatur.",
+      "Lorem ipsum dolor, sit amet consectetur adipisicing elit. Possimus facere minus, molestiae dolore fugiat aut necessitatibus quibusdam reiciendis, vitae deleniti eveniet voluptatibus. Expedita exercitationem neque voluptatem consequatur reprehenderit nobis pariatur.",
+      "Lorem ipsum dolor, sit amet consectetur adipisicing elit. Possimus facere minus, molestiae dolore fugiat aut necessitatibus quibusdam reiciendis, vitae deleniti eveniet voluptatibus. Expedita exercitationem neque voluptatem consequatur reprehenderit nobis pariatur."
+    ],
+    "Specification": [
+      {
+        "title": "Key Features",
+        "lists": [
+          "6.7 iniches IPS LCD display",
+          "Mediatek Helio G85 (12mm)",
+          "4GB RAM/128 internal storage",
+          "50 MP, f/18, (wide), AF,2 MP, f/24",
+          "8 MP front-facing Camera battery",
+          "5,000 mAh non-removeable battery",
+          "15W fast charging support"
+        ]
+      },
+      {
+        "title": "What's in the box ",
+        "lists": [
+          "6.7 iniches IPS LCD display",
+          "Mediatek Helio G85 (12mm)",
+          "4GB RAM/128 internal storage",
+          "50 MP, f/18, (wide), AF,2 MP, f/24",
+          "8 MP front-facing Camera battery",
+          "5,000 mAh non-removeable battery",
+          "15W fast charging support"
+        ]
+      },
+      {
+        "title": "Specification",
+        "lists": [
+          "6.7 iniches IPS LCD display",
+          "Mediatek Helio G85 (12mm)",
+          "4GB RAM/128 internal storage",
+          "50 MP, f/18, (wide), AF,2 MP, f/24",
+          "8 MP front-facing Camera battery",
+          "5,000 mAh non-removeable battery",
+          "15W fast charging support"
+        ]
+      }
+    ],
+    "discription": [
+      {
+        "Images": ["/test.jpg", "/test2.jpg", "/test.jpg", "/test2.jpg"],
+        "Discription": "500 watt Strenght fast in capture",
+        "sub_discription": "500 watt Strenght fast in capture"
+      },
+      {
+        "Images": ["/test.jpg", "/test2.jpg", "/test.jpg", "/test2.jpg"],
+        "Discription": "500 watt Strenght fast in capture",
+        "sub_discription": "500 watt Strenght fast in capture"
+      },
+      {
+        "title": "Front and Rear Camera View",
+        "Images": ["/test.jpg"],
+        "Discription": "500 watt Strenght fast in capture",
+        "sub_discription": "500 watt Strenght fast in capture"
+      },
+      {
+        "title": "Front and Rear Camera View",
+        "Images": ["/test.jpg", "/test2.jpg"]
+      },
+      {
+        "title": "Front and Rear Camera View",
+        "Images": ["/test.jpg", "/test.jpg", "/test2.jpg"]
+      },
+      {
+        "title": "Front and Rear Camera View",
+        "Images": [
+          "/test.jpg",
+          "/test2.jpg",
+          "/test.jpg",
+          "/test2.jpg",
+          "/test2.jpg"
+        ],
+        "Discription": "500 watt Strenght fast in capture",
+        "sub_discription": "500 watt Strenght fast in capture"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "ProductName": "Iphone 12 pro",
+    "category": "technology",
+    "image": "/test.jpg",
+    "avaiableLength": 12,
+    "verified": true,
+    "oldprice": 129000,
+    "newprice": 125000,
+    "brand": "IOS",
+    "details": [
+      "Lorem ipsum dolor, sit amet consectetur adipisicing elit. Possimus facere minus, molestiae dolore fugiat aut necessitatibus quibusdam reiciendis, vitae deleniti eveniet voluptatibus. Expedita exercitationem neque voluptatem consequatur reprehenderit nobis pariatur.",
+      "Lorem ipsum dolor, sit amet consectetur adipisicing elit. Possimus facere minus, molestiae dolore fugiat aut necessitatibus quibusdam reiciendis, vitae deleniti eveniet voluptatibus. Expedita exercitationem neque voluptatem consequatur reprehenderit nobis pariatur.",
+      "Lorem ipsum dolor, sit amet consectetur adipisicing elit. Possimus facere minus, molestiae dolore fugiat aut necessitatibus quibusdam reiciendis, vitae deleniti eveniet voluptatibus. Expedita exercitationem neque voluptatem consequatur reprehenderit nobis pariatur."
+    ],
+    "Specification": [
+      {
+        "title": "Key Features",
+        "lists": [
+          "6.7 iniches IPS LCD display",
+          "Mediatek Helio G85 (12mm)",
+          "4GB RAM/128 internal storage",
+          "50 MP, f/18, (wide), AF,2 MP, f/24",
+          "8 MP front-facing Camera battery",
+          "5,000 mAh non-removeable battery",
+          "15W fast charging support"
+        ]
+      },
+      {
+        "title": "What's in the box ",
+        "lists": [
+          "6.7 iniches IPS LCD display",
+          "Mediatek Helio G85 (12mm)",
+          "4GB RAM/128 internal storage",
+          "50 MP, f/18, (wide), AF,2 MP, f/24",
+          "8 MP front-facing Camera battery",
+          "5,000 mAh non-removeable battery",
+          "15W fast charging support"
+        ]
+      },
+      {
+        "title": "Specification",
+        "lists": [
+          "6.7 iniches IPS LCD display",
+          "Mediatek Helio G85 (12mm)",
+          "4GB RAM/128 internal storage",
+          "50 MP, f/18, (wide), AF,2 MP, f/24",
+          "8 MP front-facing Camera battery",
+          "5,000 mAh non-removeable battery",
+          "15W fast charging support"
+        ]
+      }
+    ],
+    "discription": [
+      {
+        "Images": ["/test.jpg", "/test2.jpg", "/test.jpg", "/test2.jpg"],
+        "Discription": "500 watt Strenght fast in capture",
+        "sub_discription": "500 watt Strenght fast in capture"
+      },
+      {
+        "Images": ["/test.jpg", "/test2.jpg", "/test.jpg", "/test2.jpg"],
+        "Discription": "500 watt Strenght fast in capture",
+        "sub_discription": "500 watt Strenght fast in capture"
+      },
+      {
+        "title": "Front and Rear Camera View",
+        "Images": ["/test.jpg"],
+        "Discription": "500 watt Strenght fast in capture",
+        "sub_discription": "500 watt Strenght fast in capture"
+      },
+      {
+        "title": "Front and Rear Camera View",
+        "Images": ["/test.jpg", "/test2.jpg"]
+      },
+      {
+        "title": "Front and Rear Camera View",
+        "Images": ["/test.jpg", "/test.jpg", "/test2.jpg"]
+      },
+      {
+        "title": "Front and Rear Camera View",
+        "Images": [
+          "/test.jpg",
+          "/test2.jpg",
+          "/test.jpg",
+          "/test2.jpg",
+          "/test2.jpg"
+        ],
+        "Discription": "500 watt Strenght fast in capture",
+        "sub_discription": "500 watt Strenght fast in capture"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "ProductName": "Iphone 12 pro",
+    "category": "technology",
+    "image": "/test.jpg",
+    "avaiableLength": 12,
+    "verified": true,
+    "oldprice": 129000,
+    "newprice": 125000,
+    "brand": "IOS",
+    "details": [
+      "Lorem ipsum dolor, sit amet consectetur adipisicing elit. Possimus facere minus, molestiae dolore fugiat aut necessitatibus quibusdam reiciendis, vitae deleniti eveniet voluptatibus. Expedita exercitationem neque voluptatem consequatur reprehenderit nobis pariatur.",
+      "Lorem ipsum dolor, sit amet consectetur adipisicing elit. Possimus facere minus, molestiae dolore fugiat aut necessitatibus quibusdam reiciendis, vitae deleniti eveniet voluptatibus. Expedita exercitationem neque voluptatem consequatur reprehenderit nobis pariatur.",
+      "Lorem ipsum dolor, sit amet consectetur adipisicing elit. Possimus facere minus, molestiae dolore fugiat aut necessitatibus quibusdam reiciendis, vitae deleniti eveniet voluptatibus. Expedita exercitationem neque voluptatem consequatur reprehenderit nobis pariatur."
+    ],
+    "Specification": [
+      {
+        "title": "Key Features",
+        "lists": [
+          "6.7 iniches IPS LCD display",
+          "Mediatek Helio G85 (12mm)",
+          "4GB RAM/128 internal storage",
+          "50 MP, f/18, (wide), AF,2 MP, f/24",
+          "8 MP front-facing Camera battery",
+          "5,000 mAh non-removeable battery",
+          "15W fast charging support"
+        ]
+      },
+      {
+        "title": "What's in the box ",
+        "lists": [
+          "6.7 iniches IPS LCD display",
+          "Mediatek Helio G85 (12mm)",
+          "4GB RAM/128 internal storage",
+          "50 MP, f/18, (wide), AF,2 MP, f/24",
+          "8 MP front-facing Camera battery",
+          "5,000 mAh non-removeable battery",
+          "15W fast charging support"
+        ]
+      },
+      {
+        "title": "Specification",
+        "lists": [
+          "6.7 iniches IPS LCD display",
+          "Mediatek Helio G85 (12mm)",
+          "4GB RAM/128 internal storage",
+          "50 MP, f/18, (wide), AF,2 MP, f/24",
+          "8 MP front-facing Camera battery",
+          "5,000 mAh non-removeable battery",
+          "15W fast charging support"
+        ]
+      }
+    ],
+    "discription": [
+      {
+        "Images": ["/test.jpg", "/test2.jpg", "/test.jpg", "/test2.jpg"],
+        "Discription": "500 watt Strenght fast in capture",
+        "sub_discription": "500 watt Strenght fast in capture"
+      },
+      {
+        "Images": ["/test.jpg", "/test2.jpg", "/test.jpg", "/test2.jpg"],
+        "Discription": "500 watt Strenght fast in capture",
+        "sub_discription": "500 watt Strenght fast in capture"
+      },
+      {
+        "title": "Front and Rear Camera View",
+        "Images": ["/test.jpg"],
+        "Discription": "500 watt Strenght fast in capture",
+        "sub_discription": "500 watt Strenght fast in capture"
+      },
+      {
+        "title": "Front and Rear Camera View",
+        "Images": ["/test.jpg", "/test2.jpg"]
+      },
+      {
+        "title": "Front and Rear Camera View",
+        "Images": ["/test.jpg", "/test.jpg", "/test2.jpg"]
+      },
+      {
+        "title": "Front and Rear Camera View",
+        "Images": [
+          "/test.jpg",
+          "/test2.jpg",
+          "/test.jpg",
+          "/test2.jpg",
+          "/test2.jpg"
+        ],
+        "Discription": "500 watt Strenght fast in capture",
+        "sub_discription": "500 watt Strenght fast in capture"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "ProductName": "Rice ",
+    "category": "food",
+    "image": "/test.jpg",
+    "avaiableLength": 12,
+    "verified": true,
+    "oldprice": 129000,
+    "newprice": 125000,
+    "brand": "IOS",
+    "details": [
+      "Lorem ipsum dolor, sit amet consectetur adipisicing elit. Possimus facere minus, molestiae dolore fugiat aut necessitatibus quibusdam reiciendis, vitae deleniti eveniet voluptatibus. Expedita exercitationem neque voluptatem consequatur reprehenderit nobis pariatur.",
+      "Lorem ipsum dolor, sit amet consectetur adipisicing elit. Possimus facere minus, molestiae dolore fugiat aut necessitatibus quibusdam reiciendis, vitae deleniti eveniet voluptatibus. Expedita exercitationem neque voluptatem consequatur reprehenderit nobis pariatur.",
+      "Lorem ipsum dolor, sit amet consectetur adipisicing elit. Possimus facere minus, molestiae dolore fugiat aut necessitatibus quibusdam reiciendis, vitae deleniti eveniet voluptatibus. Expedita exercitationem neque voluptatem consequatur reprehenderit nobis pariatur."
+    ],
+    "Specification": [
+      {
+        "title": "Key Features",
+        "lists": [
+          "6.7 iniches IPS LCD display",
+          "Mediatek Helio G85 (12mm)",
+          "4GB RAM/128 internal storage",
+          "50 MP, f/18, (wide), AF,2 MP, f/24",
+          "8 MP front-facing Camera battery",
+          "5,000 mAh non-removeable battery",
+          "15W fast charging support"
+        ]
+      },
+      {
+        "title": "What's in the box ",
+        "lists": [
+          "6.7 iniches IPS LCD display",
+          "Mediatek Helio G85 (12mm)",
+          "4GB RAM/128 internal storage",
+          "50 MP, f/18, (wide), AF,2 MP, f/24",
+          "8 MP front-facing Camera battery",
+          "5,000 mAh non-removeable battery",
+          "15W fast charging support"
+        ]
+      },
+      {
+        "title": "Specification",
+        "lists": [
+          "6.7 iniches IPS LCD display",
+          "Mediatek Helio G85 (12mm)",
+          "4GB RAM/128 internal storage",
+          "50 MP, f/18, (wide), AF,2 MP, f/24",
+          "8 MP front-facing Camera battery",
+          "5,000 mAh non-removeable battery",
+          "15W fast charging support"
+        ]
+      }
+    ],
+    "discription": [
+      {
+        "Images": ["/test.jpg", "/test2.jpg", "/test.jpg", "/test2.jpg"],
+        "Discription": "500 watt Strenght fast in capture",
+        "sub_discription": "500 watt Strenght fast in capture"
+      },
+      {
+        "Images": ["/test.jpg", "/test2.jpg", "/test.jpg", "/test2.jpg"],
+        "Discription": "500 watt Strenght fast in capture",
+        "sub_discription": "500 watt Strenght fast in capture"
+      },
+      {
+        "title": "Front and Rear Camera View",
+        "Images": ["/test.jpg"],
+        "Discription": "500 watt Strenght fast in capture",
+        "sub_discription": "500 watt Strenght fast in capture"
+      },
+      {
+        "title": "Front and Rear Camera View",
+        "Images": ["/test.jpg", "/test2.jpg"]
+      },
+      {
+        "title": "Front and Rear Camera View",
+        "Images": ["/test.jpg", "/test.jpg", "/test2.jpg"]
+      },
+      {
+        "title": "Front and Rear Camera View",
+        "Images": [
+          "/test.jpg",
+          "/test2.jpg",
+          "/test.jpg",
+          "/test2.jpg",
+          "/test2.jpg"
+        ],
+        "Discription": "500 watt Strenght fast in capture",
+        "sub_discription": "500 watt Strenght fast in capture"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "ProductName": "Iphone 12 pro",
+    "category": "technology",
+    "image": "/test.jpg",
+    "avaiableLength": 12,
+    "verified": true,
+    "oldprice": 129000,
+    "newprice": 125000,
+    "brand": "IOS",
+    "details": [
+      "Lorem ipsum dolor, sit amet consectetur adipisicing elit. Possimus facere minus, molestiae dolore fugiat aut necessitatibus quibusdam reiciendis, vitae deleniti eveniet voluptatibus. Expedita exercitationem neque voluptatem consequatur reprehenderit nobis pariatur.",
+      "Lorem ipsum dolor, sit amet consectetur adipisicing elit. Possimus facere minus, molestiae dolore fugiat aut necessitatibus quibusdam reiciendis, vitae deleniti eveniet voluptatibus. Expedita exercitationem neque voluptatem consequatur reprehenderit nobis pariatur.",
+      "Lorem ipsum dolor, sit amet consectetur adipisicing elit. Possimus facere minus, molestiae dolore fugiat aut necessitatibus quibusdam reiciendis, vitae deleniti eveniet voluptatibus. Expedita exercitationem neque voluptatem consequatur reprehenderit nobis pariatur."
+    ],
+    "Specification": [
+      {
+        "title": "Key Features",
+        "lists": [
+          "6.7 iniches IPS LCD display",
+          "Mediatek Helio G85 (12mm)",
+          "4GB RAM/128 internal storage",
+          "50 MP, f/18, (wide), AF,2 MP, f/24",
+          "8 MP front-facing Camera battery",
+          "5,000 mAh non-removeable battery",
+          "15W fast charging support"
+        ]
+      },
+      {
+        "title": "What's in the box ",
+        "lists": [
+          "6.7 iniches IPS LCD display",
+          "Mediatek Helio G85 (12mm)",
+          "4GB RAM/128 internal storage",
+          "50 MP, f/18, (wide), AF,2 MP, f/24",
+          "8 MP front-facing Camera battery",
+          "5,000 mAh non-removeable battery",
+          "15W fast charging support"
+        ]
+      },
+      {
+        "title": "Specification",
+        "lists": [
+          "6.7 iniches IPS LCD display",
+          "Mediatek Helio G85 (12mm)",
+          "4GB RAM/128 internal storage",
+          "50 MP, f/18, (wide), AF,2 MP, f/24",
+          "8 MP front-facing Camera battery",
+          "5,000 mAh non-removeable battery",
+          "15W fast charging support"
+        ]
+      }
+    ],
+    "discription": [
+      {
+        "Images": ["/test.jpg", "/test2.jpg", "/test.jpg", "/test2.jpg"],
+        "Discription": "500 watt Strenght fast in capture",
+        "sub_discription": "500 watt Strenght fast in capture"
+      },
+      {
+        "Images": ["/test.jpg", "/test2.jpg", "/test.jpg", "/test2.jpg"],
+        "Discription": "500 watt Strenght fast in capture",
+        "sub_discription": "500 watt Strenght fast in capture"
+      },
+      {
+        "title": "Front and Rear Camera View",
+        "Images": ["/test.jpg"],
+        "Discription": "500 watt Strenght fast in capture",
+        "sub_discription": "500 watt Strenght fast in capture"
+      },
+      {
+        "title": "Front and Rear Camera View",
+        "Images": ["/test.jpg", "/test2.jpg"]
+      },
+      {
+        "title": "Front and Rear Camera View",
+        "Images": ["/test.jpg", "/test.jpg", "/test2.jpg"]
+      },
+      {
+        "title": "Front and Rear Camera View",
+        "Images": [
+          "/test.jpg",
+          "/test2.jpg",
+          "/test.jpg",
+          "/test2.jpg",
+          "/test2.jpg"
+        ],
+        "Discription": "500 watt Strenght fast in capture",
+        "sub_discription": "500 watt Strenght fast in capture"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "ProductName": "Iphone 12 pro",
+    "category": "food",
+    "image": "/test.jpg",
+    "avaiableLength": 12,
+    "verified": true,
+    "oldprice": 129000,
+    "newprice": 125000,
+    "brand": "IOS",
+    "details": [
+      "Lorem ipsum dolor, sit amet consectetur adipisicing elit. Possimus facere minus, molestiae dolore fugiat aut necessitatibus quibusdam reiciendis, vitae deleniti eveniet voluptatibus. Expedita exercitationem neque voluptatem consequatur reprehenderit nobis pariatur.",
+      "Lorem ipsum dolor, sit amet consectetur adipisicing elit. Possimus facere minus, molestiae dolore fugiat aut necessitatibus quibusdam reiciendis, vitae deleniti eveniet voluptatibus. Expedita exercitationem neque voluptatem consequatur reprehenderit nobis pariatur.",
+      "Lorem ipsum dolor, sit amet consectetur adipisicing elit. Possimus facere minus, molestiae dolore fugiat aut necessitatibus quibusdam reiciendis, vitae deleniti eveniet voluptatibus. Expedita exercitationem neque voluptatem consequatur reprehenderit nobis pariatur."
+    ],
+    "Specification": [
+      {
+        "title": "Key Features",
+        "lists": [
+          "6.7 iniches IPS LCD display",
+          "Mediatek Helio G85 (12mm)",
+          "4GB RAM/128 internal storage",
+          "50 MP, f/18, (wide), AF,2 MP, f/24",
+          "8 MP front-facing Camera battery",
+          "5,000 mAh non-removeable battery",
+          "15W fast charging support"
+        ]
+      },
+      {
+        "title": "What's in the box ",
+        "lists": [
+          "6.7 iniches IPS LCD display",
+          "Mediatek Helio G85 (12mm)",
+          "4GB RAM/128 internal storage",
+          "50 MP, f/18, (wide), AF,2 MP, f/24",
+          "8 MP front-facing Camera battery",
+          "5,000 mAh non-removeable battery",
+          "15W fast charging support"
+        ]
+      },
+      {
+        "title": "Specification",
+        "lists": [
+          "6.7 iniches IPS LCD display",
+          "Mediatek Helio G85 (12mm)",
+          "4GB RAM/128 internal storage",
+          "50 MP, f/18, (wide), AF,2 MP, f/24",
+          "8 MP front-facing Camera battery",
+          "5,000 mAh non-removeable battery",
+          "15W fast charging support"
+        ]
+      }
+    ],
+    "discription": [
+      {
+        "Images": ["/test.jpg", "/test2.jpg", "/test.jpg", "/test2.jpg"],
+        "Discription": "500 watt Strenght fast in capture",
+        "sub_discription": "500 watt Strenght fast in capture"
+      },
+      {
+        "Images": ["/test.jpg", "/test2.jpg", "/test.jpg", "/test2.jpg"],
+        "Discription": "500 watt Strenght fast in capture",
+        "sub_discription": "500 watt Strenght fast in capture"
+      },
+      {
+        "title": "Front and Rear Camera View",
+        "Images": ["/test.jpg"],
+        "Discription": "500 watt Strenght fast in capture",
+        "sub_discription": "500 watt Strenght fast in capture"
+      },
+      {
+        "title": "Front and Rear Camera View",
+        "Images": ["/test.jpg", "/test2.jpg"]
+      },
+      {
+        "title": "Front and Rear Camera View",
+        "Images": ["/test.jpg", "/test.jpg", "/test2.jpg"]
+      },
+      {
+        "title": "Front and Rear Camera View",
+        "Images": [
+          "/test.jpg",
+          "/test2.jpg",
+          "/test.jpg",
+          "/test2.jpg",
+          "/test2.jpg"
+        ],
+        "Discription": "500 watt Strenght fast in capture",
+        "sub_discription": "500 watt Strenght fast in capture"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "ProductName": "Iphone 12 pro",
+    "category": "technology",
+    "image": "/test.jpg",
+    "avaiableLength": 12,
+    "verified": true,
+    "oldprice": 129000,
+    "newprice": 125000,
+    "brand": "IOS",
+    "details": [
+      "Lorem ipsum dolor, sit amet consectetur adipisicing elit. Possimus facere minus, molestiae dolore fugiat aut necessitatibus quibusdam reiciendis, vitae deleniti eveniet voluptatibus. Expedita exercitationem neque voluptatem consequatur reprehenderit nobis pariatur.",
+      "Lorem ipsum dolor, sit amet consectetur adipisicing elit. Possimus facere minus, molestiae dolore fugiat aut necessitatibus quibusdam reiciendis, vitae deleniti eveniet voluptatibus. Expedita exercitationem neque voluptatem consequatur reprehenderit nobis pariatur.",
+      "Lorem ipsum dolor, sit amet consectetur adipisicing elit. Possimus facere minus, molestiae dolore fugiat aut necessitatibus quibusdam reiciendis, vitae deleniti eveniet voluptatibus. Expedita exercitationem neque voluptatem consequatur reprehenderit nobis pariatur."
+    ],
+    "Specification": [
+      {
+        "title": "Key Features",
+        "lists": [
+          "6.7 iniches IPS LCD display",
+          "Mediatek Helio G85 (12mm)",
+          "4GB RAM/128 internal storage",
+          "50 MP, f/18, (wide), AF,2 MP, f/24",
+          "8 MP front-facing Camera battery",
+          "5,000 mAh non-removeable battery",
+          "15W fast charging support"
+        ]
+      },
+      {
+        "title": "What's in the box ",
+        "lists": [
+          "6.7 iniches IPS LCD display",
+          "Mediatek Helio G85 (12mm)",
+          "4GB RAM/128 internal storage",
+          "50 MP, f/18, (wide), AF,2 MP, f/24",
+          "8 MP front-facing Camera battery",
+          "5,000 mAh non-removeable battery",
+          "15W fast charging support"
+        ]
+      },
+      {
+        "title": "Specification",
+        "lists": [
+          "6.7 iniches IPS LCD display",
+          "Mediatek Helio G85 (12mm)",
+          "4GB RAM/128 internal storage",
+          "50 MP, f/18, (wide), AF,2 MP, f/24",
+          "8 MP front-facing Camera battery",
+          "5,000 mAh non-removeable battery",
+          "15W fast charging support"
+        ]
+      }
+    ],
+    "discription": [
+      {
+        "Images": ["/test.jpg", "/test2.jpg", "/test.jpg", "/test2.jpg"],
+        "Discription": "500 watt Strenght fast in capture",
+        "sub_discription": "500 watt Strenght fast in capture"
+      },
+      {
+        "Images": ["/test.jpg", "/test2.jpg", "/test.jpg", "/test2.jpg"],
+        "Discription": "500 watt Strenght fast in capture",
+        "sub_discription": "500 watt Strenght fast in capture"
+      },
+      {
+        "title": "Front and Rear Camera View",
+        "Images": ["/test.jpg"],
+        "Discription": "500 watt Strenght fast in capture",
+        "sub_discription": "500 watt Strenght fast in capture"
+      },
+      {
+        "title": "Front and Rear Camera View",
+        "Images": ["/test.jpg", "/test2.jpg"]
+      },
+      {
+        "title": "Front and Rear Camera View",
+        "Images": ["/test.jpg", "/test.jpg", "/test2.jpg"]
+      },
+      {
+        "title": "Front and Rear Camera View",
+        "Images": [
+          "/test.jpg",
+          "/test2.jpg",
+          "/test.jpg",
+          "/test2.jpg",
+          "/test2.jpg"
+        ],
+        "Discription": "500 watt Strenght fast in capture",
+        "sub_discription": "500 watt Strenght fast in capture"
+      }
+    ]
+  }
+]
